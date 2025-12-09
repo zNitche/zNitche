@@ -1,8 +1,8 @@
 ## Hello there ...
 
 - :briefcase: Full-time Software Developer.
-- :computer: Working with Raspberry Pi microcomputers & microcontrollers.
-- :desktop_computer: Linux.
-- :keyboard: Currently programming in Python and JS/TS.
-- :spider_web: Creating Flask, Django and React apps.
-- :calendar: Coding since 2020.
+- :desktop_computer: Linux & macOS.
+- :heart: software & hardware.
+- :electric_plug: Raspberry Pi & AVR.
+- :keyboard: Python, JS/TS, C.
+- :calendar: Coding since 2019.
