@@ -6,3 +6,5 @@
 - :electric_plug: Raspberry Pi & AVR.
 - :keyboard: Python, JS/TS, C.
 - :calendar: Coding since 2019.
+
+#### No LLM generated code here, all hits and misses are mine.
